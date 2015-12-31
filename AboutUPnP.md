@@ -1,0 +1,20 @@
+# Introduction
+
+We have decided to implement a UPnP interface on top of the SMD server to make it possible to browse and discover music in the SMD library from the UPnP client application of your choice.
+
+The UPnP interface is focused at functions to browse and search in your library, it's still work in progress but it's continuously getting more functionality. As of today (october 2011), UPnP plugin is not yet fully functional (you can not yet play browsed music).
+For managing library data we will probably continue to use the custom JSON based HTTP interface, possibly some simple management operations might also be exposed via UPnP.
+
+Note that due to its early state, the UPnP server in SMD is currently deactivated in the default distribution of SMD, but you can find instructions how to activate it on the [installation instruction page](SoftwareInstallation.md).
+
+# Screenshots
+
+## Accessing SMD from Linn Kinsky Desktop
+![http://socialmusicdiscovery.googlecode.com/svn/wiki/AboutUPnP/smd-kinsky-album-details.jpg](http://socialmusicdiscovery.googlecode.com/svn/wiki/AboutUPnP/smd-kinsky-album-details.jpg)
+![http://socialmusicdiscovery.googlecode.com/svn/wiki/AboutUPnP/smd-kinsky-artist.jpg](http://socialmusicdiscovery.googlecode.com/svn/wiki/AboutUPnP/smd-kinsky-artist.jpg)
+
+## Accessing SMD from Foobar
+![http://socialmusicdiscovery.googlecode.com/svn/wiki/AboutUPnP/smd-foobar-upnp.png](http://socialmusicdiscovery.googlecode.com/svn/wiki/AboutUPnP/smd-foobar-upnp.png)
+
+## Accessing SMD from Windows Media Player
+![http://socialmusicdiscovery.googlecode.com/svn/wiki/AboutUPnP/smd-wmp-upnp.png](http://socialmusicdiscovery.googlecode.com/svn/wiki/AboutUPnP/smd-wmp-upnp.png)
