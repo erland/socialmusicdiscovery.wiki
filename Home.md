@@ -3,7 +3,6 @@ Social Music Discovery is an application that integrates with Logitech Squeezebo
   * [[About SMD|AboutSMD]]
     * [[About rich clients|AboutRichClients]]
     * [[About UPnP support|AboutUPnP]]
-
   * [[Definitions and abbreviations|Definitions]]
   * [[Roadmap/Backlog|Roadmap]]
   * [[Requirements|Requirements]]
@@ -17,7 +16,6 @@ Social Music Discovery is an application that integrates with Logitech Squeezebo
   * [[Description of scanner integration|ScannerIntegration]]
   * [[List of API/database changes required in SBS|SBSChanges]]
   * [[Online sources interesting to integrate|OnlineSources]]
-
   * [[Things to do|Tasks]]
 
   * Software
@@ -38,10 +36,12 @@ Social Music Discovery is an application that integrates with Logitech Squeezebo
       * [[Generic Browse API|SoftwareSMDServerGenericBrowseAPI]]
     * [[SMD Yggdrasil (Rich client)|Yggdrasil]]
     * [[SMD Frontend|SoftwareSMDFrontend]]
+
   * Prototypes
     * [[Duplicate Detector plugin|PrototypeDuplicateDetector]]
     * [[Neo4J SMD Server|PrototypeNeo4J]]
     * [[UPnP browse/search API|PrototypeUPnP]]
     * [[RCP based SMD Frontend|PrototypeRCPClient]]
+
   * Sponsors
     * [Modelling tools by Visual Paradigm](http://www.visual-paradigm.com/product/vpuml/)
