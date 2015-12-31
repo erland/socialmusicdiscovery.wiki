@@ -1,0 +1,69 @@
+# Introduction
+
+This page contains a description of the structure and contents of the information managed by the Social Music Discovery Application
+
+Note that the UML model is handled through community edition of [Visual Paradigm for UML](http://www.visual-paradigm.com/product/vpuml/)
+<br />
+![http://images.visual-paradigm.com/vpuml/vpuml_title_80.png](http://images.visual-paradigm.com/vpuml/vpuml_title_80.png)
+
+Visual Paradigm has sponsored us with a 6-month license to the Professional version of Visual Paradigm which contains a bit more features needed for advanced modeling. All team members are allowed to install this license but each team member can only run it on one machine at the time. The license is only allowed to be used for the work within this project, so it's not a general purpose license which you can use in other projects.
+
+Anyone that wants a license, contact Erland or reply to the following thread in the mailing list:
+http://groups.google.com/group/socialmusicdiscovery-developers/t/e0f537382aeb056d
+
+If you only want to view models and don't plan to modify them, you can use the Community Edition.
+
+## Visual Paradigm instructions
+Here are some short instructions where you find things in Visual Paradigm.
+  * A good start is to select the "Diagram Navigation" tab at the upper left corner on Visual Paradigm.
+  * Under "UML Diagrams/Class Diagram" in the "Diagram Navigation" tab, you will find the domain model diagrams, as you can see later on this page there are three of them (Core, Subjective, Classification)
+  * Under "UML Diagrams/Object Diagram" in the "Diagram Navigation" tab, you will find the sample releases which have modeled based on the domain model.
+  * After you have done some change, commit the updated vpp file and generate a png image using "File/Export/Active Diagram as Image" and commit that too.
+    * Sample releases that have been modeled should be linked from the [domain model samples page](DomainModelSamples.md)
+
+**Note!**
+  * Currently there is no locking in the svn repository of the model file (due to Google Code limitations), so if two users are editing the model file simultaneously only one will be able to commit it.
+  * It's important that you do an update from svn before you start to ensure that you have the latest version.
+  * Due to this, it's suitable that you post to the mailing list if you plan to do some addition that takes a long time, this way other people can avoid changing the model files during this time.
+  * There is no merging of binary files in svn, so if this happens and you aren't able to commit, you need to either:
+    * Redo your changes in the latest version
+    * If you have added a release sample, you can save your version with a new file name and then:
+      1. Make sure to update from svn so the DomainModel.vpp is the latest version
+      1. In your personal model file, select all objects in a diagram and select "Edit/Copy/Default Copy (With VP UML CE)
+      1. In the DomainModel.vpp file, select to create a new diagram and then select Edit/Paste View.
+
+The main domain model in Visual Paradigm can be found here:
+https://socialmusicdiscovery.googlecode.com/svn/wiki/DatabaseModel/
+
+The main model file is the one called DomainModel.vpp
+
+If you just want to experiment, you can create your own model file in parallel with the DomainModel.vpp file. Just prefix it with your name and make sure you create it by copying the latest DomainModel.vpp file, for example use a file name like RobinDomainModel.vpp.
+
+# Domain Model
+Sample albums represented with the domain model structures can be found the page: [DomainModelSamples](DomainModelSamples.md)
+## Core model
+![http://socialmusicdiscovery.googlecode.com/svn/wiki/DatabaseModel/DomainModel.png](http://socialmusicdiscovery.googlecode.com/svn/wiki/DatabaseModel/DomainModel.png)
+
+## Subjective model
+![http://socialmusicdiscovery.googlecode.com/svn/wiki/DatabaseModel/SubjectiveModel.png](http://socialmusicdiscovery.googlecode.com/svn/wiki/DatabaseModel/SubjectiveModel.png)
+
+## Classification model
+![http://socialmusicdiscovery.googlecode.com/svn/wiki/DatabaseModel/Classification.png](http://socialmusicdiscovery.googlecode.com/svn/wiki/DatabaseModel/Classification.png)
+
+## Pages or sites containing work about music concepts/modeling
+  * http://musicontology.com/ (apparently very mature work on the topic)
+  * http://wiki.musicontology.com/index.php/Main_Page
+  * http://wiki.musicontology.com/index.php/Data_Sources
+  * http://wiki.musicontology.com/index.php/Classes_Schemas
+  * http://wiki.musicbrainz.org/Next_Generation_Schema (based on musicbrainz errors)
+  * http://wiki.musicbrainz.org/Object_Model (all about music brainz model)
+  * http://wiki.musicbrainz.org/Nadelnder_Bambus
+  * http://wiki.musicbrainz.org/Advanced_Relationships (lot of stuff on relationship)
+  * http://wiki.musicbrainz.org/Advanced_Relationship_Attribute
+  * http://wiki.musicbrainz.org/Category:Relationship_Type
+  * http://www.discogs.com/help/submission-guidelines-release.html
+  * http://www.discogs.com/help/submission-guidelines-glossary.html
+  * http://www.discogs.com/help/submission-guidelines-updating-an-artist.html
+
+
+# Physical

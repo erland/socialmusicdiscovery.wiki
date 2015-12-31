@@ -1,0 +1,16 @@
+### Purpose
+<One line purpose of use case>
+
+### Actors
+  * <Actor using the use case>
+  * 
+
+### Description
+<free multilline description, in the narrative form or as
+a list of actions, very straightforward, minimal if or optional
+elements>
+
+### Additional Information
+  * <Some alternative scenario>
+  * <Some exception that could happen and needs to be handled>
+  * <Some extra information to make the use case easier to understand>

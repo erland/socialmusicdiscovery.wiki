@@ -1,0 +1,11 @@
+#A page for wiki tests or alike.
+
+# Introduction
+
+Have fun with this page
+
+
+# Embeding google drawing shared image
+
+Has a direct http link, you have to add a fake parameter ending with .png to see the image:
+![https://docs.google.com/drawings/pub?id=1SNpxKsXldvIxM_zHvewt1hzChyzpRPRLBa1BVjyzexo&w=993&h=536&foobar.png](https://docs.google.com/drawings/pub?id=1SNpxKsXldvIxM_zHvewt1hzChyzpRPRLBa1BVjyzexo&w=993&h=536&foobar.png)

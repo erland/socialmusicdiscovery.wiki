@@ -1,0 +1,213 @@
+# Introduction
+This is a page where we collect information about different online sources which would be interesting to integrate in SMD.
+
+# Online metadata sources
+This section contains online metadata sources that would be interesting to integrate in SMD.
+  * **Amazon.com**
+    * http://aws.amazon.com/
+    * User ratings and reviews
+    * Album images
+  * **AMG (allmusic.com)**
+    * http://www.allmusic.com
+    * Have API but with expensive licensing costs which makes it hard to integrate
+  * **DBTune**
+    * http://dbtune.org/
+    * Could be interesting, more investigation needed.
+  * **Discogs**
+    * http://www.discogs.com/
+    * Nice API, free (but should verify now): http://www.discogs.com/help/api
+    * Lot of detailed information
+    * very complete
+    * Also have a complete database dump: http://www.discogs.com/data/
+  * **FreeDB2**
+    * http://www.freedb2.org/
+    * Do we need it ? Or is this information already in the tags ?
+  * **Gracenote CDDB**
+    * http://www.gracenote.com/
+    * Commercial, licensing costs has to be investigated
+  * **LastFM**
+    * http://www.last.fm/api
+    * Very interesting for integration
+    * Statistical data based on play counts from world, region and friends
+    * Album/Artist images
+    * Biographies
+  * **Musicbrainz**
+    * Metadata API: http://wiki.musicbrainz.org/XMLWebService
+    * Very interesting for integration, especially for the musicbrainz identities
+    * Also have a raw database dump: http://musicbrainz.org/doc/Database_Download
+  * **Music Ontology**
+    * http://musicontology.com/
+    * http://wiki.musicontology.com/
+    * Sample data: http://wiki.musicontology.com/index.php/Examples
+    * Standard for meta data, also seems to have services to get the data
+    * Could be interesting, more investigation needed.
+  * **Wikipedia**
+    * http://en.wikipedia.org/wiki/Template:Infobox_musical_artist
+    * Special template for music artists where information could be retrieved
+  * **Echo Nest**
+    * http://developer.echonest.com/
+    * Huge metadata base
+    * Have API (free for non commercial usage)
+
+
+# Online streaming sources
+This section contains online streaming sources that would be interesting to integrate in SMD.
+
+  * **Grooveshark**
+    * http://listen.grooveshark.com
+    * Have a streaming API but it's only available on request
+    * Streaming only available to premium members
+  * **Spotify**
+    * http://developer.spotify.com
+    * XML based HTTP API for metadata with links to Spotify urls
+    * Native API for streaming
+    * Can probably be integrated through the third party Spotify plugin available in SBS
+    * Streaming only available to premium members
+  * **Deezer**
+    * http://www.deezer.com/en/api
+    * Supported on MySB.com
+    * Could possibly be integrated through MySB.com
+  * **Napster**
+    * http://developer.napster.com/
+    * Supported on MySB.com ?
+    * Could possibly be integrated through MySB.com ?
+  * **Rhapsody**
+    * http://webservices.rhapsody.com/
+    * Might have interesting metadata besides streaming as they have a specific service for this.
+    * Supported on MySB.com ?
+    * Could possibly be integrated through MySB.com ?
+  * **Pandora**
+    * http://pandora.com
+    * http://code.google.com/p/openpandora/
+    * Supported on MySB.com ?
+    * Could possibly be integrated through MySB.com ?
+  * **Slacker**
+    * http://www.slacker.com/
+    * Supported on MySB.com ?
+    * Could possibly be integrated through MySB.com ?
+  * 
+
+# Other not yet investigated source
+  * **eMusic**
+    * http://developer.emusic.com/
+    * Preview music
+    * License have restriction regarding competing applications
+  * **Society of Sound**
+    * http://blog.bowers-wilkins.com/
+    * Music related community
+  * **YouTube**
+    * http://code.google.com/apis/youtube/overview.html
+    * Mainly audio previewing is of interest
+    * Micense forbids separating the audio from stream, so this might be problematic
+    * Might be possible to integrate as links that open a YouTube video in a web browser
+  * **Facebook**
+    * http://developers.facebook.com/
+    * Recommendations from friends
+  * **Twitter**
+    * http://apiwiki.twitter.com/
+    * Recommendations from friends
+  * **Fanfare Magazine Archive**
+    * http://www.fanfarearchive.com/
+    * Reviews
+    * Don't seem to have any API
+  * **Uncut** (magazine)
+    * http://www.uncut.co.uk/
+    * Magazine/Articles
+    * Don't seem to have any API
+  * **AmericanaUI** (magazine)
+    * http://www.americana-uk.com
+    * Magazine/Articles
+    * Don't seem to have any API
+  * **Zane Lowe** (rss feed)
+    * http://www.bbc.co.uk/blogs/zanelowe/rss.xml
+    * New recommendation once a day
+  * **tape.tv**
+    * http://www.tape.tv
+    * Video watching site, only audio is of interest to us
+    * Only available in Germany and maybe some other countries soon
+    * Does it have an API ?
+  * **pitchfork** (blog)
+    * http://pitchfork.com/
+    * Reviews/Articles
+    * Don't seem to have any API, maybe some RSS is available ?
+  * **Hype Machine** (blog)
+    * http://hypem.com/
+    * http://musichackdayboston.pbworks.com/Location-aware+Blog-aware+Contextual+Concerts+Listing
+    * Reviews/Articles
+  * **Blip.fm**
+    * http://api.blip.fm/
+    * Sharing music
+  * **Soundvenue** (Blog)
+    * http://www.soundvenue.com/
+  * **Resident Advisor** (Blog)
+    * http://www.residentadvisor.net/
+  * **Boomkat** (store?)
+    * http://boomkat.com/
+    * Spotify integration: http://www.spotikat.com/
+  * **Metacritic**
+    * http://www.metacritic.com/albums
+    * Reviews
+  * **Bleep** (store)
+    * http://bleep.com/
+  * **Electroambientspace**
+    * http://www.electroambientspace.com/
+    * Reviews
+  * **Drowned in Sound**
+    * http://drownedinsound.com/
+    * Reviews
+  * **Gigwize**
+    * http://www.gigwise.com/
+    * Concerts
+  * **Live Nation**
+    * http://www.livenation.com/
+    * Concerts
+    * Had and API but they no longer accept new users, at least not on their international site
+  * **Google**
+    * http://www.billboard.biz/bbbiz/content_display/industry/e3ifbadade3d03a99b1a14b4cb8b34c7122
+    * Rumor of Google music service
+  * **Ping**
+    * http://www.apple.com/itunes/ping/
+    * No known API, at least not yet
+  * **FreeDB**
+    * http://www.freedb.org/
+    * Also have a raw database dump: http://ftp.freedb.org/pub/freedb/
+  * **Freebase**
+    * http://www.freebase.com
+    * Metadata site that contains a lot of relations to related sites
+    * Contains a lot more than music but it feels like the information about music might be of interest
+    * Have API for both read and write
+    * http://www.freebase.com/docs/data
+  * **iTunes Music Store**
+    * Have a JSON based search API
+    * http://www.apple.com/itunes/affiliates/resources/documentation/itunes-store-web-service-search-api.html
+    * 30 seconds previews are available without having to use iTunes, this could possibly be useful.
+    * AMG ID to iTunes ID mapping are available, this could possibly be useful to be able to open a web browser towards AMG web site
+  * **7digital**
+    * Music store and previews and meta data
+    * Have API which is free for non commercial usage
+    * http://developer.7digital.net/
+  * **Mynamusic**
+    * https://www.mynamusic.com/
+    * Not sure if and how it could be integrated but they have an API and it's about music discovery
+  * **Tuneefy**
+    * Search for a track in multiple online streaming services
+    * http://tuneefy.com/
+    * API: http://api.tuneefy.com/
+
+# Other sites/tools which is of interest
+  * **tuneglue**
+    * http://audiomap.tuneglue.net/
+    * Interesting way to browse artist relations, not usre if it's open source or possible to integrate
+  * **Acoustid**
+    * http://acoustid.org/
+    * http://wiki.acoustid.org/wiki/Chromaprint
+    * Automatic identification of music and retrieval of Musicbrainz tags.
+    * The project is in an early stage but this should be very interesting to integrate
+  * **LastFM fingerprint**
+    * https://github.com/lastfm/Fingerprinter
+    * Fingerprint library that works towards LastFM
+
+  * **Million Song Dataset**
+    * http://labrosa.ee.columbia.edu/millionsong/
+    * Huge dataset with downloadable metadata as SQLite databases
+    * Not sure if we can use it for anything but it sounds interesting

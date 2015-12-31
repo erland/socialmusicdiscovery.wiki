@@ -1,0 +1,28 @@
+# SVN structure
+The top level svn tree starts here:
+> https://socialmusicdiscovery.googlecode.com/svn
+However, only use this if you like to add a new main module that doesn't fit in any of the sub structures listed below.
+
+The svn source code tree is divided in the following structure to be able to contain the various parts
+  * **localserver/trunk** (https://socialmusicdiscovery.googlecode.com/svn/localserver/trunk)
+    * **src** (Sub directory that contains the source code)
+      * **smd-server** - [SMD Server](SoftwareSMDServer.md) (https://socialmusicdiscovery.googlecode.com/svn/localserver/trunk/src/smd-server)
+      * **smd-frontend** - [SMD Frontend](SoftwareSMDFrontend.md) (https://socialmusicdiscovery.googlecode.com/svn/localserver/trunk/src/smd-frontend)
+      * **smd-plugin** - [SMD Plugin](SoftwarePlugin.md) (https://socialmusicdiscovery.googlecode.com/svn/localserver/trunk/src/smd-plugin)
+      * **bundles** - (OSGi bundles needed for Yggdrasil, RCP client prototype and other Eclipse projects) (https://socialmusicdiscovery.googlecode.com/svn/localserver/trunk/src/bundles)
+  * **yggdrasil/trunk** [Yggdrasil (rich client)](Yggdrasil.md) (https://socialmusicdiscovery.googlecode.com/svn/yggdrasil/trunk)
+    * **src** - Yggdrasil source code (https://socialmusicdiscovery.googlecode.com/svn/yggdrasil/trunk/src)
+  * **prototypes** (https://socialmusicdiscovery.googlecode.com/svn/prototypes)
+    * Create your a sub directory under the "prototypes" directory if you like to commit some prototyping project which we haven't decided if it should be part of the official release yet. We shouldn't need to have any "trunk", "tags", "branches" structure under each prototype directory but we can decide for each prototype what's needed.
+    * **RCP Client** (Now replaced by Yggdrasil) (https://socialmusicdiscovery.googlecode.com/svn/prototypes/ClientRCP_maven)
+    * **Duplicate Detector** (https://socialmusicdiscovery.googlecode.com/svn/prototypes/DuplicateDetector)
+    * **Neo4J server** [Server using Neo4J](PrototypeNeo4JSMD.md) (https://socialmusicdiscovery.googlecode.com/svn/prototypes/neo4j)
+  * **tools** (https://socialmusicdiscovery.googlecode.com/svn/tools)
+    * Create a sub directory under the "tools" directory for external tools, for example the unique ID verification tool would be suitable to commit here, the directory should have its own "trunk", "branches", "tags" directories to make it possible to manage different releases later on, for example:
+    * **uniqueidverifier**
+      * **trunk**
+        * **src** (this is where all the source code for the tool is)
+      * **tags**
+      * **branches**
+
+For instruction about how to build the various module, see [the build instructions](BuildInstructions.md)
